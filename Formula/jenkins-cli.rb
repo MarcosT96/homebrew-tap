@@ -6,28 +6,28 @@
 class JenkinsCli < Formula
   desc "Jenkins CLI + MCP server — trigger builds, check status, tail logs from the terminal"
   homepage "https://github.com/MarcosT96/jenkins-cli"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/MarcosT96/jenkins-cli/releases/download/v#{version}/jenkins-aarch64-apple-darwin"
-      sha256 "fd01ee27e2742305b6938f55d74e78c6d171fb85bd175f4c30e24e5ebd8a77d0"
+      sha256 "83e2adb8532990cfcf66c5fc5646d437a90b4930483980a66755cd83cce81b2f"
     end
     on_intel do
       url "https://github.com/MarcosT96/jenkins-cli/releases/download/v#{version}/jenkins-x86_64-apple-darwin"
-      sha256 "605d97fb093e7bb8eb1971a90c73200e74d34e4e1f339b9a9432aa4b3bc6e19c"
+      sha256 "97e3c6e50cfa0a03f6786296a2d36a1213c59976e6adf7bdf8e51ec2c563495b"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/MarcosT96/jenkins-cli/releases/download/v#{version}/jenkins-aarch64-unknown-linux-gnu"
-      sha256 "4652276962efe50a99be8397a94b258c27e8a571e52e55b6aec0b689606b0192"
+      sha256 "a8efbf6c687deb80b9f6e4e71be635040e8a62c7fffd216dccc3c6e6537a74a2"
     end
     on_intel do
       url "https://github.com/MarcosT96/jenkins-cli/releases/download/v#{version}/jenkins-x86_64-unknown-linux-gnu"
-      sha256 "d3f390075ca2f8cae3dc84fb2569bef1681e84465dfa3126efce64541da39552"
+      sha256 "e1d3bc8d09e4babb744fc9171ce6ddb5b80d616b1fed1e9b550b1beec5242579"
     end
   end
 
